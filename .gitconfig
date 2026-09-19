@@ -1,0 +1,7 @@
+[init]
+	defaultBranch = master
+[user]
+	name = Arif Yıldırım
+	email = ay@rinsus.com
+[help]
+	autoCorrect = prompt
