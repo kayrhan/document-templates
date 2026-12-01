@@ -25,6 +25,7 @@ It must be one of the following:
 * **refactor:** For changes that neither fixes a bug nor adds a feature. Changes that do not affect the meaning of the code (white-space, formatting, missing semicolons, etc.) also should be evaluated under this type.
 * **security:** For changes that affect safety of the code.
 * **performance:** For changes that aim to improve performance of the code without changing the workflow.
+* **chore:** For routine maintenance tasks and configuration updates that do not affect source or test files.
 
 ## Revert
 
