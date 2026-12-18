@@ -1,0 +1,23 @@
+name: Feature Request
+description: Suggest a new capability for the project.
+labels: ["Feature Request"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this feature solve?
+      description: Describe who needs this feature and what they are trying to do.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would you like to be able to do?
+      description: Give an example of how you would use the feature.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or Workarounds
+      description: How do you handle this today, and where does that approach fall short?

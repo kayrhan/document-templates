@@ -1,0 +1,46 @@
+name: Bug Report
+description: Report something that does not work as expected.
+labels: ["Bug"]
+body:
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: Describe the problem and include the exact error message if you saw one.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: List the steps or share a minimal example.
+      placeholder: |
+        1. Open Settings and select Dark Mode.
+        2. Save the changes and reload the page.
+        3. Notice that the theme switches back to Light Mode.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: input
+    id: project-version
+    attributes:
+      label: Project Version or Commit Hash
+      description: Enter the version number or commit hash of the build where you encountered the issue.
+      placeholder: "1.2.3 or a1b2c3d"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Include any relevant OS, browser, or runtime versions.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs or Screenshots
+      description: Remove secrets and personal information before sharing.

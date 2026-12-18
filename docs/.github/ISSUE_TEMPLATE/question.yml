@@ -1,0 +1,16 @@
+name: Question
+description: Ask for help using or understanding the project.
+labels: ["Question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: What would you like to know?
+      description: Explain what you are trying to do and what you need help with.
+    validations:
+      required: true
+  - type: textarea
+    id: attempts
+    attributes:
+      label: What have you tried?
+      description: Mention any documentation you checked or examples you followed.

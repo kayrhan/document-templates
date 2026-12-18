@@ -1,0 +1,18 @@
+name: Enhancement
+description: Suggest an improvement to an existing feature, design, or workflow.
+labels: ["Enhancement"]
+body:
+  - type: textarea
+    id: current
+    attributes:
+      label: How does the feature work today?
+      description: Identify the feature and describe what makes it difficult to use.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What would you change?
+      description: Explain how the change would improve the current experience.
+    validations:
+      required: true

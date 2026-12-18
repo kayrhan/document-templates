@@ -1,0 +1,23 @@
+name: Documentation
+description: Report missing, outdated, or unclear documentation.
+labels: ["Documentation"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Page or Topic
+      description: Link to the relevant section or name the topic that needs documentation.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is missing, incorrect, or unclear?
+      description: Describe what you wanted to learn and where you got stuck.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested Update
+      description: Describe what you would add, change, or remove from the documentation.
